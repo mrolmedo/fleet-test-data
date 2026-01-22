@@ -1,10 +1,10 @@
 namespace: bundle-diffs-example
-
+name: this-is-to-test-that-diff-will-fail-if-names-longer-than-63characters-are-used
 diff:
   comparePatches:
   - apiVersion: v1
     kind: ConfigMap
-    name: this-is-to-test-that-diff-will-fail-if-names-longer-than-63characters-are-used
+    name: configmap-this-is-to-test-that-diff-will-fail-if-names-longer-than-63characters-are-used
     namespace: bundle-diffs-example
     operations:
     - {"op":"remove", "path":"/data"}
