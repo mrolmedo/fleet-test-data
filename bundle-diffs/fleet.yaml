@@ -4,7 +4,7 @@ diff:
   comparePatches:
   - apiVersion: v1
     kind: ConfigMap
-    name: app-config
+    name: this-is-to-test-that-diff-will-fail-if-names-longer-than-63characters-are-used
     namespace: bundle-diffs-example
     operations:
     - {"op":"remove", "path":"/data"}
