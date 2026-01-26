@@ -5,12 +5,12 @@ diff:
   - apiVersion: v1
     kind: ConfigMap
     name: configmap-this-is-to-test-that-diff-will-fail-if-names-longer-than-66charact
-    namespace: bundle-diffs-example
+    namespace: bundle-diffs-example66
     operations:
     - {"op":"remove", "path":"/data"}
   - apiVersion: v1
     kind: Service
     name: sleeper
-    namespace: bundle-diffs-example
+    namespace: bundle-diffs-example66
     operations:
     - {"op":"remove", "path":"/spec/ports"}
