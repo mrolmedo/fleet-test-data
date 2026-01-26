@@ -1,5 +1,5 @@
 namespace: bundle-diffs-example53
-name: this-is-to-test-that-diff-will-work-if-names-shorter53
+name: this-is-to-test-that-bundle-will-work-if-names-longer-than-53characters
 diff:
   comparePatches:
   - apiVersion: v1
