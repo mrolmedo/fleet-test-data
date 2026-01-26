@@ -10,7 +10,7 @@ diff:
     - {"op":"remove", "path":"/data"}
   - apiVersion: v1
     kind: Service
-    name: sleeper
+    name: app-service
     namespace: bundle-diffs-example54
     operations:
     - {"op":"remove", "path":"/spec/ports"}
