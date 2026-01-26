@@ -4,7 +4,7 @@ diff:
   comparePatches:
   - apiVersion: v1
     kind: ConfigMap
-    name: this-is-to-test-that-resources-name-longer-than-53-are-shortened
+    name: this-is-to-test-that-resources-name-longer-than-63-characters-are-shortened-with-fleet
     namespace: bundle-diffs-example54
     operations:
     - {"op":"remove", "path":"/data"}
