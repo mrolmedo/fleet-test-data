@@ -11,6 +11,6 @@ diff:
   - apiVersion: v1
     kind: Service
     name: sleeper
-    namespace: this-is-to-test-that-bundles-name-longer-than-53-fails
+    namespace: bundle-diffs-example54
     operations:
     - {"op":"remove", "path":"/spec/ports"}
