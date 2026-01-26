@@ -1,0 +1,16 @@
+namespace: bundle-diffs-example54
+name: this-is-to-test-that-bundles-name-longer-than-53-fails
+diff:
+  comparePatches:
+  - apiVersion: v1
+    kind: ConfigMap
+    name: this-is-to-test-that-bundles-name-longer-than-53
+    namespace: bundle-diffs-example54
+    operations:
+    - {"op":"remove", "path":"/data"}
+  - apiVersion: v1
+    kind: Service
+    name: sleeper
+    namespace: this-is-to-test-that-bundles-name-longer-than-53-fails
+    operations:
+    - {"op":"remove", "path":"/spec/ports"}
