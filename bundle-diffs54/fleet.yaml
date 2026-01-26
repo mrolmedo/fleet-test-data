@@ -1,10 +1,10 @@
 namespace: bundle-diffs-example54
-name: this-is-to-test-that-bundles-name-longer-than-53-fails
+name: this-is-to-test-that-bundles-name-longer-than-53-failing
 diff:
   comparePatches:
   - apiVersion: v1
     kind: ConfigMap
-    name: this-is-to-test-that-bundles-name-longer-than-53
+    name: this-is-to-test-that-bundles-name-longer-than-54
     namespace: bundle-diffs-example54
     operations:
     - {"op":"remove", "path":"/data"}
